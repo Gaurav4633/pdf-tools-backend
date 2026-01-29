@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.log
+.DS_Store
+app/storage/uploads/*
+app/storage/outputs/*
+app/storage/temp/*
+!app/storage/uploads/.gitkeep
+!app/storage/outputs/.gitkeep
+!app/storage/temp/.gitkeep

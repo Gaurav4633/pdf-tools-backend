@@ -1,0 +1,15 @@
+Flask>=2.3.0
+Flask-CORS>=4.0.0
+PyPDF2>=3.0.0
+camelot-py[cv]>=0.10.1
+ghostscript>=0.7
+pdfminer.six>=20221105
+werkzeug>=2.3.0
+APScheduler>=3.10.0
+pdf2docx
+pdf2image
+Pillow
+python-docx
+pandas
+openpyxl
+
